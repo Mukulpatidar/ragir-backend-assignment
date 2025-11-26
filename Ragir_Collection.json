@@ -1,0 +1,96 @@
+{
+	"info": {
+		"_postman_id": "b3e5a46f-1234-4567-8900-ragirassignment",
+		"name": "Ragir Backend Assignment",
+		"description": "API Collection for RAGIR Internship Assignment. Port configured to 9393.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Create Organizer",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Tech Innovators\",\n    \"email\": \"contact@techinnovators.com\",\n    \"phone\": \"9876543210\",\n    \"businessType\": \"Technology\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:9393/api/organizers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9393",
+					"path": [
+						"api",
+						"organizers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "2. Search Organizers",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:9393/api/organizers/search?q=tech&page=0&size=5",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9393",
+					"path": [
+						"api",
+						"organizers",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "tech"
+						},
+						{
+							"key": "page",
+							"value": "0"
+						},
+						{
+							"key": "size",
+							"value": "5"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "3. Get Single Organizer",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:9393/api/organizers/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9393",
+					"path": [
+						"api",
+						"organizers",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
